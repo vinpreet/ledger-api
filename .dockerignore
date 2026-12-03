@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+.pytest_cache
+.ruff_cache
+.hypothesis
+.coverage
+htmlcov
+**/__pycache__
+*.db
+tests
+.claude
+CLAUDE.md
